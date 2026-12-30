@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Foodieland — recipes, cooking inspiration and culinary articles."
+    />
+    <title>Contact us | Foodieland</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container site-container nav-row">
+        <a class="brand" href="index.html" aria-label="Foodieland home"
+          ><img
+            src="assets/icons/foodieland-logo.svg"
+            width="110"
+            height="30"
+            alt="Foodieland."
+        /></a>
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-toggle visually-hidden"
+          aria-label="Open or close navigation"
+        />
+        <label for="nav-toggle" class="mobile-toggle" aria-hidden="true"
+          ><span></span><span></span><span></span
+        ></label>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="recipe.html">Recipes</a
+          ><a href="blog.html">Blog</a
+          ><a href="contact.html" aria-current="page">Contact</a
+          ><a href="index.html#about">About us</a>
+        </nav>
+        <div class="header-social">
+          <div class="social-links">
+            <a
+              href="https://www.facebook.com/"
+              aria-label="Facebook"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="assets/icons/facebook.svg"
+                class="icon"
+                alt=""
+                aria-hidden="true" /></a
+            ><a
+              href="https://www.twitter.com/"
+              aria-label="Twitter"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="assets/icons/twitter.svg"
+                class="icon"
+                alt=""
+                aria-hidden="true" /></a
+            ><a
+              href="https://www.instagram.com/"
+              aria-label="Instagram"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="assets/icons/instagram.svg"
+                class="icon"
+                alt=""
+                aria-hidden="true"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="container site-container contact-section">
+        <h1>Contact us</h1>
+        <div class="row detail-grid contact-grid">
+          <div class="col-12 col-lg-4">
+            <div class="contact-visual">
+              <img
+                src="assets/images/contact-chef.webp"
+                alt="Chef with a thumbs-up"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div class="col-12 col-lg-8">
+            <form class="contact-form" action="#contact-demo" method="get">
+              <div class="row form-grid">
+                <div class="col-12 col-md-6">
+                  <label for="name">NAME</label
+                  ><input
+                    id="name"
+                    type="text"
+                    placeholder="Enter your name..."
+                    required
+                  />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="email">EMAIL ADDRESS</label
+                  ><input
+                    id="email"
+                    type="email"
+                    placeholder="Your email address..."
+                    required
+                  />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="subject">SUBJECT</label
+                  ><input
+                    id="subject"
+                    type="text"
+                    placeholder="Enter subject..."
+                    required
+                  />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="enquiry">ENQUIRY TYPE</label
+                  ><select id="enquiry">
+                    <option>Advertising</option>
+                    <option>General enquiry</option>
+                    <option>Recipe question</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="message">MESSAGES</label
+                  ><textarea
+                    id="message"
+                    placeholder="Enter your messages..."
+                    required
+                  ></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn-black">Submit</button>
+              <p id="contact-demo" class="form-feedback" role="status">
+                This is a frontend preview; your message was not sent.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section
+        class="newsletter container site-container"
+        aria-labelledby="newsletter-title"
+      >
+        <div class="newsletter-inner">
+          <img
+            src="assets/images/newsletter-salad.webp"
+            alt=""
+            class="newsletter-salad"
+            loading="lazy"
+            decoding="async"
+          /><img
+            src="assets/images/newsletter-leaf.webp"
+            alt=""
+            class="newsletter-leaf"
+            loading="lazy"
+            decoding="async"
+          /><img
+            src="assets/images/newsletter-plate.webp"
+            alt=""
+            class="newsletter-plate"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="newsletter-content">
+            <h2 id="newsletter-title">Deliciousness to your inbox</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad
+              minim
+            </p>
+            <form class="newsletter-form" action="#subscribe-demo" method="get">
+              <label class="visually-hidden" for="subscribe-email"
+                >Email address</label
+              ><input
+                type="email"
+                id="subscribe-email"
+                placeholder="Your email address..."
+                required
+              /><button type="submit" class="btn-black">Subscribe</button>
+            </form>
+            <p class="form-feedback" id="subscribe-demo" role="status">
+              This is a frontend preview; subscriptions are not sent.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="container site-container recommendation">
+        <h2>Check out the delicious recipe</h2>
+        <div class="row recipe-grid small-grid">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="recipe-card recipe-card-small">
+              <div class="recipe-image">
+                <a href="recipe.html"
+                  ><div
+                    class="crop"
+                    style="aspect-ratio: 290/200; border-radius: 20px"
+                  >
+                    <img
+                      src="assets/images/mixed-tropical-fruit-salad-with-superfood-boosts.webp"
+                      alt="Mixed Tropical Fruit Salad with Superfood Boosts"
+                      style="
+                        left: 0%;
+                        top: -10%;
+                        width: 100%;
+                        height: 145.60001%;
+                        object-fit: cover;
+                      "
+                      loading="lazy"
+                      decoding="async"
+                    /></div></a
+                ><label class="favorite" title="Toggle favorite"
+                  ><input
+                    type="checkbox"
+                    aria-label="Favorite Mixed Tropical Fruit Salad with Superfood Boosts"
+                    checked /><span
+                    ><img
+                      src="assets/icons/heart-gray.svg"
+                      class="icon heart-off"
+                      alt=""
+                      aria-hidden="true" /><img
+                      src="assets/icons/heart-red.svg"
+                      class="icon heart-on"
+                      alt=""
+                      aria-hidden="true" /></span
+                ></label>
+              </div>
+              <h3>
+                <a href="recipe.html"
+                  >Mixed Tropical Fruit Salad with Superfood Boosts</a
+                >
+              </h3>
+              <div class="recipe-meta">
+                <span
+                  ><img
+                    src="assets/icons/timer.svg"
+                    class="icon"
+                    alt=""
+                    aria-hidden="true"
+                  />30 Minutes</span
+                ><span
+                  ><img
+                    src="assets/icons/fork-knife.svg"
+                    class="icon"
+                    alt=""
+                    aria-hidden="true"
+                  />Healthy</span
+                >
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="recipe-card recipe-card-small">
+              <div class="recipe-image">
+                <a href="recipe.html"
+                  ><div
+                    class="crop"
+                    style="aspect-ratio: 290/200; border-radius: 20px"
+                  >
+                    <img
+                      src="assets/images/big-and-juicy-wagyu-beef-cheeseburger.webp"
+                      alt="Big and Juicy Wagyu Beef Cheeseburger"
+                      style="
+                        left: 0%;
+                        top: -24.00006%;
+                        width: 100%;
+                        height: 145.60001%;
+                        object-fit: cover;
+                      "
+                      loading="lazy"
+                      decoding="async"
+                    /></div></a
+                ><label class="favorite" title="Toggle favorite"
+                  ><input
+                    type="checkbox"
+                    aria-label="Favorite Big and Juicy Wagyu Beef Cheeseburger" /><span
+                    ><img
+                      src="assets/icons/heart-gray.svg"
+                      class="icon heart-off"
+                      alt=""
+                      aria-hidden="true" /><img
+                      src="assets/icons/heart-red.svg"
+                      class="icon heart-on"
+                      alt=""
+                      aria-hidden="true" /></span
+                ></label>
+              </div>
+              <h3>
+                <a href="recipe.html">Big and Juicy Wagyu Beef Cheeseburger</a>
+              </h3>
+              <div class="recipe-meta">
+                <span
+                  ><img
+                    src="assets/icons/timer.svg"
+                    class="icon"
+                    alt=""
+                    aria-hidden="true"
+                  />30 Minutes</span
+                ><span
+                  ><img
+                    src="assets/icons/fork-knife.svg"
+                    class="icon"
+                    alt=""
+                    aria-hidden="true"
+                  />Western</span
+                >
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="recipe-card recipe-card-small">
+              <div class="recipe-image">
+                <a href="recipe.html"
+                  ><div
+                    class="crop"
+                    style="aspect-ratio: 290/200; border-radius: 20px"
+                  >
+                    <img
+                      src="assets/images/healthy-japanese-fried-rice-with-asparagus.webp"
+                      alt="Healthy Japanese Fried Rice with Asparagus"
+                      style="
+                        left: 0%;
+                        top: -24.00006%;
+                        width: 100%;
+                        height: 145.60001%;
+                        object-fit: cover;
+                      "
+                      loading="lazy"
+                      decoding="async"
+                    /></div></a
+                ><label class="favorite" title="Toggle favorite"
+                  ><input
+                    type="checkbox"
+                    aria-label="Favorite Healthy Japanese Fried Rice with Asparagus"
+                    checked /><span
+                    ><img
+                      src="assets/icons/heart-gray.svg"
+                      class="icon heart-off"
+                      alt=""
+                      aria-hidden="true" /><img
+                      src="assets/icons/heart-red.svg"
+                      class="icon heart-on"
+                      alt=""
+                      aria-hidden="true" /></span
+                ></label>
+              </div>
+              <h3>
+                <a href="recipe.html"
+                  >Healthy Japanese Fried Rice with Asparagus</a
+                >
+              </h3>
+              <div class="recipe-meta">
+                <span
+                  ><img
+                    src="assets/icons/timer.svg"
+                    class="icon"
+                    alt=""
+                    aria-hidden="true"
+                  />30 Minutes</span
+                ><span
+                  ><img
+                    src="assets/icons/fork-knife.svg"
+                    class="icon"
+                    alt=""
+                    aria-hidden="true"
+                  />Healthy</span
+                >
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="recipe-card recipe-card-small">
+              <div class="recipe-image">
+                <a href="recipe.html"
+                  ><div
+                    class="crop"
+                    style="aspect-ratio: 290/200; border-radius: 20px"
+                  >
+                    <img
+                      src="assets/images/cauliflower-walnut-vegetarian-taco-meat.webp"
+                      alt="Cauliflower Walnut Vegetarian Taco Meat"
+                      style="
+                        left: 0%;
+                        top: -24.00006%;
+                        width: 100%;
+                        height: 145.60001%;
+                        object-fit: cover;
+                      "
+                      loading="lazy"
+                      decoding="async"
+                    /></div></a
+                ><label class="favorite" title="Toggle favorite"
+                  ><input
+                    type="checkbox"
+                    aria-label="Favorite Cauliflower Walnut Vegetarian Taco Meat" /><span
+                    ><img
+                      src="assets/icons/heart-gray.svg"
+                      class="icon heart-off"
+                      alt=""
+                      aria-hidden="true" /><img
+                      src="assets/icons/heart-red.svg"
+                      class="icon heart-on"
+                      alt=""
+                      aria-hidden="true" /></span
+                ></label>
+              </div>
+              <h3>
+                <a href="recipe.html"
+                  >Cauliflower Walnut Vegetarian Taco Meat</a
+                >
+              </h3>
+              <div class="recipe-meta">
+                <span
+                  ><img
+                    src="assets/icons/timer.svg"
+                    class="icon"
+                    alt=""
+                    aria-hidden="true"
+                  />30 Minutes</span
+                ><span
+                  ><img
+                    src="assets/icons/fork-knife.svg"
+                    class="icon"
+                    alt=""
+                    aria-hidden="true"
+                  />Eastern</span
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="container site-container site-footer">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="index.html" aria-label="Foodieland home"
+            ><img
+              src="assets/icons/foodieland-logo.svg"
+              width="110"
+              height="30"
+              alt="Foodieland."
+          /></a>
+          <p>Discover delicious recipes and everyday cooking inspiration.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="recipe.html">Recipes</a><a href="blog.html">Blog</a
+          ><a href="contact.html">Contact</a
+          ><a href="index.html#about">About us</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-credits">
+          <p class="developer-credit">
+            Frontend developed by <strong>Nazmul Islam</strong>
+          </p>
+          <p class="template-credit">
+            Original template design by
+            <a
+              href="https://www.flowbase.co/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Flowbase</a
+            >
+          </p>
+        </div>
+        <div class="social-links">
+          <a
+            href="https://www.facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><img
+              src="assets/icons/facebook.svg"
+              class="icon"
+              alt=""
+              aria-hidden="true" /></a
+          ><a
+            href="https://www.twitter.com/"
+            aria-label="Twitter"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><img
+              src="assets/icons/twitter.svg"
+              class="icon"
+              alt=""
+              aria-hidden="true" /></a
+          ><a
+            href="https://www.instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><img
+              src="assets/icons/instagram.svg"
+              class="icon"
+              alt=""
+              aria-hidden="true"
+          /></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
